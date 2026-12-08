@@ -1,0 +1,6 @@
+interface:
+  display_name: "xiaotao-win-flow"
+  short_description: "Route and analyze Windows binaries with evidence"
+  default_prompt: "Use $xiaotao-win-flow to triage and analyze a Windows executable or DLL."
+policy:
+  allow_implicit_invocation: true

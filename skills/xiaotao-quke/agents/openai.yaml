@@ -1,0 +1,6 @@
+interface:
+  display_name: "xiaotao-quke"
+  short_description: "Unpack protected Windows authorization modules"
+  default_prompt: "Use $xiaotao-quke to identify, unpack, verify, and document a protected Windows module."
+policy:
+  allow_implicit_invocation: true
